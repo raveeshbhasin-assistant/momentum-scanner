@@ -1,6 +1,6 @@
 {
  "asof": "2026-11-30",
- "scanned_at": "2026-11-30 18:50 ET",
+ "scanned_at": "2026-12-01 05:08 ET",
  "summary": {
   "open": 26,
   "by_status": {
@@ -50,7 +50,7 @@
    "P",
    "SITM"
   ],
-  "since": "2026-11-27",
+  "since": "2026-11-30",
   "new_events": [],
   "new_fires": [],
   "new_sells": [],
@@ -127,7 +127,7 @@
   {
    "ticker": "CBOE",
    "fired": "2026-07-13",
-   "fire_close": 276.36,
+   "fire_close": 275.69,
    "fire_r5": 13.1,
    "fire_volr": 1.57,
    "gap": false,
@@ -137,9 +137,9 @@
    "pinned": false,
    "pin_sessions": null,
    "pin_dev": null,
-   "base": 244.4,
+   "base": 243.8,
    "entry_date": "2026-07-14",
-   "entry": 273.82,
+   "entry": 273.15,
    "refires": 0,
    "last_fire": "2026-07-13",
    "last_refire": null,
@@ -151,14 +151,14 @@
    "checkpoint_ret": null,
    "checkpoint_exit": null,
    "price": 358.65,
-   "to_stop": -31.9,
+   "to_stop": -32.0,
    "tolerance": false,
-   "peak": 377.5,
+   "peak": 376.58,
    "sessions_since_fire": 98,
    "status": "EDGE_EXPIRED",
-   "ret": 31.0,
+   "ret": 31.3,
    "peak_ret": 37.9,
-   "whatif_ret": 31.0,
+   "whatif_ret": 31.3,
    "held": 97,
    "weight_x": 0.97,
    "cap_trim": null
@@ -512,7 +512,7 @@
    "whatif_ret": 269.6,
    "held": 308,
    "weight_x": 2.73,
-   "cap_trim": 26.7
+   "cap_trim": 26.6
   },
   {
    "ticker": "MRNA",
