@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-01",
- "scanned_at": "2026-12-01 22:55 ET",
+ "scanned_at": "2026-12-02 03:22 ET",
  "summary": {
   "open": 26,
   "by_status": {
@@ -51,19 +51,10 @@
    "SITM",
    "VIAV"
   ],
-  "since": "2026-11-30",
-  "new_events": [
-   {
-    "date": "2026-12-01",
-    "ticker": "VIAV",
-    "type": "SELL",
-    "detail": "252 sessions without a re-fire"
-   }
-  ],
+  "since": "2026-12-01",
+  "new_events": [],
   "new_fires": [],
-  "new_sells": [
-   "VIAV"
-  ],
+  "new_sells": [],
   "new_expired": [],
   "new_checkpoints": [],
   "checkpoint_open": [
@@ -90,7 +81,7 @@
    "ROKU",
    "VAL"
   ],
-  "kept_closed": 2,
+  "kept_closed": 1,
   "cap_review": [
    "LITE"
   ]

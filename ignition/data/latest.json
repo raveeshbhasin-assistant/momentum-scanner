@@ -1,7 +1,7 @@
 {
  "version": 2,
  "asof": "2026-12-01",
- "scanned_at": "2026-12-01 22:55 ET",
+ "scanned_at": "2026-12-02 03:22 ET",
  "universe": 903,
  "ledger_start": "2025-01-02",
  "rule": {
@@ -107,19 +107,10 @@
    "SITM",
    "VIAV"
   ],
-  "since": "2026-11-30",
-  "new_events": [
-   {
-    "date": "2026-12-01",
-    "ticker": "VIAV",
-    "type": "SELL",
-    "detail": "252 sessions without a re-fire"
-   }
-  ],
+  "since": "2026-12-01",
+  "new_events": [],
   "new_fires": [],
-  "new_sells": [
-   "VIAV"
-  ],
+  "new_sells": [],
   "new_expired": [],
   "new_checkpoints": [],
   "checkpoint_open": [
@@ -146,7 +137,7 @@
    "ROKU",
    "VAL"
   ],
-  "kept_closed": 2,
+  "kept_closed": 1,
   "cap_review": [
    "LITE"
   ]
@@ -461,6 +452,45 @@
    "peak_ret": 15.6,
    "whatif_ret": -32.0,
    "held": 14,
+   "weight_x": null,
+   "cap_trim": null
+  },
+  {
+   "ticker": "ARES",
+   "fired": "2025-04-11",
+   "fire_close": 130.56,
+   "fire_r5": 16.7,
+   "fire_volr": 1.86,
+   "gap": true,
+   "gap_day": "2025-04-09",
+   "gap_ret": 15.6,
+   "gap_share": 93.2,
+   "pinned": false,
+   "pin_sessions": null,
+   "pin_dev": null,
+   "base": 111.89,
+   "entry_date": "2025-04-14",
+   "entry": 133.69,
+   "refires": 0,
+   "last_fire": "2025-04-11",
+   "last_refire": null,
+   "exit_date": "2026-02-24",
+   "exit": 110.0,
+   "exit_reason": "IGNITION_FAILED",
+   "sell_signal": "2026-02-23",
+   "checkpoint": "2025-10-14",
+   "checkpoint_ret": 7.4,
+   "checkpoint_exit": 147.38,
+   "price": null,
+   "to_stop": null,
+   "tolerance": false,
+   "peak": 183.95,
+   "sessions_since_fire": 216,
+   "status": "CLOSED",
+   "ret": -17.7,
+   "peak_ret": 37.6,
+   "whatif_ret": 10.2,
+   "held": 216,
    "weight_x": null,
    "cap_trim": null
   },
@@ -4287,46 +4317,6 @@
    "cap_trim": null
   },
   {
-   "ticker": "ARES",
-   "fired": "2025-04-11",
-   "fire_close": 130.56,
-   "fire_r5": 16.7,
-   "fire_volr": 1.86,
-   "gap": true,
-   "gap_day": "2025-04-09",
-   "gap_ret": 15.6,
-   "gap_share": 93.2,
-   "pinned": false,
-   "pin_sessions": null,
-   "pin_dev": null,
-   "base": 111.89,
-   "entry_date": "2025-04-14",
-   "entry": 133.69,
-   "refires": 0,
-   "last_fire": "2025-04-11",
-   "last_refire": null,
-   "exit_date": "2026-02-24",
-   "exit": 110.0,
-   "exit_reason": "IGNITION_FAILED",
-   "sell_signal": "2026-02-23",
-   "checkpoint": "2025-10-14",
-   "checkpoint_ret": 7.4,
-   "checkpoint_exit": 147.38,
-   "price": null,
-   "to_stop": null,
-   "tolerance": false,
-   "peak": 183.95,
-   "sessions_since_fire": 216,
-   "status": "CLOSED",
-   "ret": -17.7,
-   "peak_ret": 37.6,
-   "whatif_ret": 10.2,
-   "held": 216,
-   "weight_x": null,
-   "cap_trim": null,
-   "kept": "no longer reproduced by the price rebuild; recorded exit kept"
-  },
-  {
    "ticker": "VAL",
    "fired": "2026-02-10",
    "fire_close": 79.81,
@@ -4661,6 +4651,12 @@
   },
   {
    "date": "2025-04-11",
+   "ticker": "ARES",
+   "type": "FIRE",
+   "detail": "+16.7% week on 1.86x volume"
+  },
+  {
+   "date": "2025-04-11",
    "ticker": "HOOD",
    "type": "FIRE",
    "detail": "+26.6% week on 1.7x volume"
@@ -4796,6 +4792,12 @@
    "ticker": "KTOS",
    "type": "REFIRE",
    "detail": "+15.8% week on 1.67x volume"
+  },
+  {
+   "date": "2025-07-15",
+   "ticker": "ARES",
+   "type": "EDGE_EXPIRED",
+   "detail": "63 sessions since last fire"
   },
   {
    "date": "2025-07-16",
@@ -4964,6 +4966,12 @@
    "ticker": "HIMS",
    "type": "EDGE_EXPIRED",
    "detail": "63 sessions since last fire"
+  },
+  {
+   "date": "2025-10-14",
+   "ticker": "ARES",
+   "type": "CHECKPOINT",
+   "detail": "126 sessions in, up +7.4% (under +30%): 6-month take-profit review"
   },
   {
    "date": "2025-10-15",
@@ -5336,6 +5344,12 @@
    "ticker": "JLL",
    "type": "FIRE",
    "detail": "+12.1% week on 1.73x volume; pinned at the +9.6% gap of 2026-02-18 so far"
+  },
+  {
+   "date": "2026-02-23",
+   "ticker": "ARES",
+   "type": "SELL",
+   "detail": "closed 110.73 below pre-ignition base 111.89"
   },
   {
    "date": "2026-02-24",
