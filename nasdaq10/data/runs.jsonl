@@ -37,3 +37,4 @@
 {"run_at": "2026-11-27T03:49Z", "asof": "2026-11-25", "since": "2026-11-25", "pending": false, "buys": {}, "sells": {}, "members": 100, "source": "wikipedia"}
 {"run_at": "2026-11-28T03:33Z", "asof": "2026-11-27", "since": "2026-11-25", "pending": false, "buys": {}, "sells": {}, "members": 100, "source": "wikipedia"}
 {"run_at": "2026-12-01T10:14Z", "asof": "2026-11-30", "since": "2026-11-27", "pending": true, "buys": {"SIZE": ["WMT"], "MOM": ["CRWD", "PANW"]}, "sells": {"SIZE": ["MU"], "MOM": ["SNDK", "TER"]}, "members": 100, "source": "wikipedia"}
+{"run_at": "2026-12-02T17:02Z", "asof": "2026-12-01", "since": "2026-11-30", "pending": false, "buys": {}, "sells": {}, "members": 100, "source": "wikipedia"}
