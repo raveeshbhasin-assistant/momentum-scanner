@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-02",
- "scanned_at": "2026-12-03 03:38 ET",
+ "scanned_at": "2026-12-03 08:02 ET",
  "summary": {
   "open": 25,
   "by_status": {
@@ -51,7 +51,7 @@
    "SITM",
    "VIAV"
   ],
-  "since": "2026-12-01",
+  "since": "2026-12-02",
   "new_events": [],
   "new_fires": [],
   "new_sells": [],

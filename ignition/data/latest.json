@@ -1,7 +1,7 @@
 {
  "version": 2,
  "asof": "2026-12-02",
- "scanned_at": "2026-12-03 03:38 ET",
+ "scanned_at": "2026-12-03 08:02 ET",
  "universe": 903,
  "ledger_start": "2025-01-02",
  "rule": {
@@ -107,7 +107,7 @@
    "SITM",
    "VIAV"
   ],
-  "since": "2026-12-01",
+  "since": "2026-12-02",
   "new_events": [],
   "new_fires": [],
   "new_sells": [],
@@ -2721,7 +2721,7 @@
    "ticker": "MKSI",
    "fired": "2026-02-11",
    "fire_close": 258.03,
-   "fire_r5": 17.7,
+   "fire_r5": 17.8,
    "fire_volr": 1.6,
    "gap": false,
    "gap_day": "2026-02-06",
@@ -5301,7 +5301,7 @@
    "date": "2026-02-11",
    "ticker": "MKSI",
    "type": "FIRE",
-   "detail": "+17.7% week on 1.6x volume"
+   "detail": "+17.8% week on 1.6x volume"
   },
   {
    "date": "2026-02-12",
@@ -6251,7 +6251,7 @@
    "ticker": "MRNA",
    "price": 252.67,
    "r63": 67.5,
-   "rs63": 67.6,
+   "rs63": 67.7,
    "volr": 0.7,
    "pct_from_hi": -6.1
   },
@@ -6267,7 +6267,7 @@
    "ticker": "SN",
    "price": 256.05,
    "r63": 46.1,
-   "rs63": 46.2,
+   "rs63": 46.3,
    "volr": 1.4,
    "pct_from_hi": 0.0
   },
@@ -6275,7 +6275,7 @@
    "ticker": "VNT",
    "price": 46.09,
    "r63": 42.1,
-   "rs63": 42.2,
+   "rs63": 42.3,
    "volr": 1.27,
    "pct_from_hi": -0.4
   },
@@ -6307,7 +6307,7 @@
    "ticker": "ROIV",
    "price": 46.67,
    "r63": 36.5,
-   "rs63": 36.6,
+   "rs63": 36.7,
    "volr": 1.18,
    "pct_from_hi": 0.0
   },
@@ -6323,7 +6323,7 @@
    "ticker": "GME",
    "price": 25.69,
    "r63": 35.4,
-   "rs63": 35.5,
+   "rs63": 35.6,
    "volr": 0.92,
    "pct_from_hi": -8.3
   },
@@ -6355,7 +6355,7 @@
    "ticker": "PTC",
    "price": 196.88,
    "r63": 32.0,
-   "rs63": 32.1,
+   "rs63": 32.2,
    "volr": 0.78,
    "pct_from_hi": 0.0
   },
@@ -6363,7 +6363,7 @@
    "ticker": "PVH",
    "price": 94.39,
    "r63": 30.6,
-   "rs63": 30.7,
+   "rs63": 30.8,
    "volr": 0.84,
    "pct_from_hi": -4.4
   }
