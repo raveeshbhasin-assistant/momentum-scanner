@@ -1,7 +1,7 @@
 {
  "version": 1,
  "asof": "2026-12-03",
- "run_at": "2026-12-04T10:48Z",
+ "run_at": "2026-12-04T15:28Z",
  "rule": {
   "lookback": 5,
   "drop_pct": -3.0,
