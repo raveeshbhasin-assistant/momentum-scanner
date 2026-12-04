@@ -1,7 +1,7 @@
 {
  "version": 2,
  "asof": "2026-12-03",
- "scanned_at": "2026-12-03 16:08 ET",
+ "scanned_at": "2026-12-04 05:47 ET",
  "universe": 903,
  "ledger_start": "2025-01-02",
  "rule": {
@@ -107,18 +107,9 @@
    "SITM",
    "VIAV"
   ],
-  "since": "2026-12-02",
-  "new_events": [
-   {
-    "date": "2026-12-03",
-    "ticker": "AMD",
-    "type": "FIRE",
-    "detail": "+20.8% week on 1.6x volume"
-   }
-  ],
-  "new_fires": [
-   "AMD"
-  ],
+  "since": "2026-12-03",
+  "new_events": [],
+  "new_fires": [],
   "new_sells": [],
   "new_expired": [],
   "new_checkpoints": [],
@@ -139,7 +130,7 @@
   "checkpoint_whatif": {
    "n": 110,
    "avg": 12.1,
-   "median": -10.4,
+   "median": -10.6,
    "pct_up": 39.1
   },
   "carried": [
@@ -762,7 +753,7 @@
    "checkpoint": null,
    "checkpoint_ret": null,
    "checkpoint_exit": null,
-   "price": 232.19,
+   "price": 232.14,
    "to_stop": -2.1,
    "tolerance": false,
    "peak": 276.97,
@@ -840,15 +831,15 @@
    "checkpoint": null,
    "checkpoint_ret": null,
    "checkpoint_exit": null,
-   "price": 369.69,
+   "price": 369.73,
    "to_stop": -34.1,
    "tolerance": false,
    "peak": 376.58,
    "sessions_since_fire": 101,
    "status": "EDGE_EXPIRED",
-   "ret": 35.3,
+   "ret": 35.4,
    "peak_ret": 37.9,
-   "whatif_ret": 35.3,
+   "whatif_ret": 35.4,
    "held": 100,
    "weight_x": 0.95,
    "cap_trim": null
@@ -1152,15 +1143,15 @@
    "checkpoint": null,
    "checkpoint_ret": null,
    "checkpoint_exit": null,
-   "price": 270.12,
+   "price": 270.04,
    "to_stop": -67.5,
    "tolerance": false,
    "peak": 426.89,
    "sessions_since_fire": 162,
    "status": "EDGE_EXPIRED",
-   "ret": 163.2,
+   "ret": 163.1,
    "peak_ret": 315.9,
-   "whatif_ret": 163.2,
+   "whatif_ret": 163.1,
    "held": 310,
    "weight_x": 1.84,
    "cap_trim": null
@@ -1347,13 +1338,13 @@
    "checkpoint": "2026-09-21",
    "checkpoint_ret": 28.1,
    "checkpoint_exit": 84.64,
-   "price": 83.99,
+   "price": 84.0,
    "to_stop": -31.6,
    "tolerance": false,
    "peak": 93.17,
    "sessions_since_fire": 179,
    "status": "EDGE_EXPIRED",
-   "ret": 30.7,
+   "ret": 30.8,
    "peak_ret": 45.0,
    "whatif_ret": 31.8,
    "held": 178,
@@ -1815,10 +1806,10 @@
    "checkpoint": "2026-11-25",
    "checkpoint_ret": 13.2,
    "checkpoint_exit": 83.67,
-   "price": 87.71,
+   "price": 87.67,
    "to_stop": -27.0,
    "tolerance": false,
-   "peak": 87.71,
+   "peak": 87.67,
    "sessions_since_fire": 132,
    "status": "EDGE_EXPIRED",
    "ret": 20.4,
@@ -2127,8 +2118,8 @@
    "checkpoint": null,
    "checkpoint_ret": null,
    "checkpoint_exit": null,
-   "price": 48.02,
-   "to_stop": -23.0,
+   "price": 48.01,
+   "to_stop": -22.9,
    "tolerance": false,
    "peak": 73.46,
    "sessions_since_fire": 125,
@@ -2768,7 +2759,7 @@
    "ticker": "MKSI",
    "fired": "2026-02-11",
    "fire_close": 258.03,
-   "fire_r5": 17.8,
+   "fire_r5": 17.7,
    "fire_volr": 1.6,
    "gap": false,
    "gap_day": "2026-02-06",
@@ -3258,7 +3249,7 @@
    "checkpoint": null,
    "checkpoint_ret": null,
    "checkpoint_exit": null,
-   "price": 323.03,
+   "price": 323.1,
    "to_stop": -6.8,
    "tolerance": false,
    "peak": 359.4,
@@ -3352,7 +3343,7 @@
   {
    "ticker": "QCOM",
    "fired": "2026-05-27",
-   "fire_close": 231.28,
+   "fire_close": 230.01,
    "fire_r5": 19.3,
    "fire_volr": 2.22,
    "gap": false,
@@ -3362,14 +3353,14 @@
    "pinned": false,
    "pin_sessions": null,
    "pin_dev": null,
-   "base": 193.84,
+   "base": 192.76,
    "entry_date": "2026-05-28",
-   "entry": 233.86,
+   "entry": 232.57,
    "refires": 0,
    "last_fire": "2026-05-29",
    "last_refire": null,
    "exit_date": "2026-06-11",
-   "exit": 189.89,
+   "exit": 188.84,
    "exit_reason": "IGNITION_FAILED",
    "sell_signal": "2026-06-10",
    "checkpoint": null,
@@ -3378,7 +3369,7 @@
    "price": null,
    "to_stop": null,
    "tolerance": false,
-   "peak": 248.74,
+   "peak": 247.37,
    "sessions_since_fire": 8,
    "status": "CLOSED",
    "ret": -18.8,
@@ -3531,15 +3522,15 @@
    "checkpoint": null,
    "checkpoint_ret": null,
    "checkpoint_exit": null,
-   "price": 50.38,
-   "to_stop": -14.8,
+   "price": 50.26,
+   "to_stop": -14.6,
    "tolerance": false,
    "peak": 55.88,
    "sessions_since_fire": 23,
    "status": "HOLD",
-   "ret": -10.0,
+   "ret": -10.3,
    "peak_ret": -0.2,
-   "whatif_ret": -10.0,
+   "whatif_ret": -10.3,
    "held": 24,
    "weight_x": 0.63,
    "cap_trim": null
@@ -4311,13 +4302,13 @@
    "checkpoint": "2026-08-13",
    "checkpoint_ret": 5.7,
    "checkpoint_exit": 209.64,
-   "price": 194.93,
+   "price": 195.0,
    "to_stop": -13.0,
    "tolerance": false,
    "peak": 228.37,
    "sessions_since_fire": 204,
    "status": "EDGE_EXPIRED",
-   "ret": -2.4,
+   "ret": -2.3,
    "peak_ret": 14.4,
    "whatif_ret": 5.0,
    "held": 204,
@@ -5348,7 +5339,7 @@
    "date": "2026-02-11",
    "ticker": "MKSI",
    "type": "FIRE",
-   "detail": "+17.8% week on 1.6x volume"
+   "detail": "+17.7% week on 1.6x volume"
   },
   {
    "date": "2026-02-12",
@@ -5870,7 +5861,7 @@
    "date": "2026-06-10",
    "ticker": "QCOM",
    "type": "SELL",
-   "detail": "closed 190.17 below pre-ignition base 193.84"
+   "detail": "closed 189.11 below pre-ignition base 192.76"
   },
   {
    "date": "2026-06-17",
@@ -6304,24 +6295,24 @@
    "ticker": "MRNA",
    "price": 245.96,
    "r63": 65.2,
-   "rs63": 65.7,
+   "rs63": 65.6,
    "volr": 0.69,
    "pct_from_hi": -8.6
   },
   {
    "ticker": "VFC",
-   "price": 19.49,
-   "r63": 49.4,
-   "rs63": 49.8,
-   "volr": 1.14,
+   "price": 19.48,
+   "r63": 49.3,
+   "rs63": 49.7,
+   "volr": 1.15,
    "pct_from_hi": -12.4
   },
   {
    "ticker": "SN",
-   "price": 257.82,
-   "r63": 47.1,
+   "price": 257.99,
+   "r63": 47.2,
    "rs63": 47.6,
-   "volr": 1.35,
+   "volr": 1.36,
    "pct_from_hi": 0.0
   },
   {
@@ -6334,10 +6325,10 @@
   },
   {
    "ticker": "VNT",
-   "price": 46.15,
+   "price": 46.13,
    "r63": 39.8,
-   "rs63": 40.3,
-   "volr": 1.26,
+   "rs63": 40.2,
+   "volr": 1.27,
    "pct_from_hi": -0.3
   },
   {
@@ -6352,23 +6343,23 @@
    "ticker": "PANW",
    "price": 461.91,
    "r63": 39.2,
-   "rs63": 39.6,
-   "volr": 1.3,
+   "rs63": 39.5,
+   "volr": 1.31,
    "pct_from_hi": 0.0
   },
   {
    "ticker": "PVH",
-   "price": 100.15,
-   "r63": 38.3,
-   "rs63": 38.7,
-   "volr": 0.89,
+   "price": 100.11,
+   "r63": 38.2,
+   "rs63": 38.6,
+   "volr": 0.9,
    "pct_from_hi": 0.0
   },
   {
    "ticker": "BIIB",
    "price": 308.25,
    "r63": 37.3,
-   "rs63": 37.8,
+   "rs63": 37.7,
    "volr": 1.12,
    "pct_from_hi": 0.0
   },
@@ -6376,31 +6367,31 @@
    "ticker": "ROIV",
    "price": 47.19,
    "r63": 37.1,
-   "rs63": 37.6,
+   "rs63": 37.5,
    "volr": 1.18,
    "pct_from_hi": 0.0
   },
   {
    "ticker": "FCN",
-   "price": 210.22,
-   "r63": 37.1,
-   "rs63": 37.5,
-   "volr": 0.94,
+   "price": 210.15,
+   "r63": 37.0,
+   "rs63": 37.4,
+   "volr": 0.95,
    "pct_from_hi": -1.0
   },
   {
    "ticker": "OKTA",
    "price": 232.17,
    "r63": 36.2,
-   "rs63": 36.7,
+   "rs63": 36.6,
    "volr": 1.05,
    "pct_from_hi": 0.0
   },
   {
    "ticker": "IDXX",
-   "price": 712.04,
+   "price": 712.05,
    "r63": 34.5,
-   "rs63": 35.0,
+   "rs63": 34.9,
    "volr": 0.98,
    "pct_from_hi": -1.9
   },
@@ -6408,39 +6399,46 @@
    "ticker": "SAIC",
    "price": 169.18,
    "r63": 34.1,
-   "rs63": 34.6,
+   "rs63": 34.5,
    "volr": 1.01,
    "pct_from_hi": 0.0
   },
   {
    "ticker": "BAH",
-   "price": 98.08,
-   "r63": 33.7,
-   "rs63": 34.1,
-   "volr": 0.92,
+   "price": 98.06,
+   "r63": 33.6,
+   "rs63": 34.0,
+   "volr": 0.93,
    "pct_from_hi": -1.2
   }
  ],
  "near_misses": [
   {
+   "ticker": "PANW",
+   "r5": 29.7,
+   "volr": 1.31,
+   "price": 461.91,
+   "short": "volume"
+  },
+  {
    "ticker": "DELL",
    "r5": 26.6,
    "volr": 1.33,
-   "price": 376.09,
+   "price": 376.18,
    "short": "volume"
   },
   {
    "ticker": "ANET",
-   "r5": 22.6,
-   "volr": 1.31,
-   "price": 201.12,
+   "r5": 22.7,
+   "volr": 1.33,
+   "price": 201.15,
    "short": "volume"
   },
   {
    "ticker": "SN",
-   "r5": 10.9,
-   "volr": 1.35,
-   "price": 257.82,
+   "r5": 11.0,
+   "volr": 1.36,
+   "price": 257.99,
    "short": "both"
   },
   {
@@ -6448,6 +6446,13 @@
    "r5": 9.8,
    "volr": 1.42,
    "price": 365.89,
+   "short": "both"
+  },
+  {
+   "ticker": "JCI",
+   "r5": 8.2,
+   "volr": 1.31,
+   "price": 147.64,
    "short": "both"
   }
  ]
