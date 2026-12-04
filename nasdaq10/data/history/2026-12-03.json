@@ -1,7 +1,7 @@
 {
  "version": 1,
  "asof": "2026-12-03",
- "run_at": "2026-12-03T21:13Z",
+ "run_at": "2026-12-04T10:49Z",
  "rule": {
   "n": 10,
   "mom_far": 252,
@@ -841,7 +841,7 @@
   }
  ],
  "summary": {
-  "since": "2026-12-01",
+  "since": "2026-12-03",
   "rebalance_pending": false,
   "buys": {},
   "sells": {}
