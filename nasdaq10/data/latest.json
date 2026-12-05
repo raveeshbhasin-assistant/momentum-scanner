@@ -1,7 +1,7 @@
 {
  "version": 1,
- "asof": "2026-12-03",
- "run_at": "2026-12-04T10:49Z",
+ "asof": "2026-12-04",
+ "run_at": "2026-12-05T03:09Z",
  "rule": {
   "n": 10,
   "mom_far": 252,
@@ -61,12 +61,12 @@
  "next": {
   "rank_on": "2026-12-31",
   "trade_on": "2027-01-04",
-  "sessions_to_rank": 19,
+  "sessions_to_rank": 18,
   "pending": false
  },
  "held_month": "2026-12",
  "held_since": "2026-12-01",
- "bench_this_month": 0.32,
+ "bench_this_month": -2.33,
  "strategies": [
   {
    "code": "SIZE",
@@ -78,10 +78,10 @@
      "rank_at_pick": 1,
      "metric_at_pick": 5144.4,
      "entry_px": 351.19,
-     "last": 346.85,
-     "ret": -1.24,
+     "last": 345.87,
+     "ret": -1.51,
      "rank_now": 1,
-     "metric_now": 5040.5
+     "metric_now": 5026.2
     },
     {
      "ticker": "NVDA",
@@ -89,10 +89,10 @@
      "rank_at_pick": 2,
      "metric_at_pick": 3683.6,
      "entry_px": 156.67,
-     "last": 150.57,
-     "ret": -3.74,
-     "rank_now": 2,
-     "metric_now": 3635.8
+     "last": 138.81,
+     "ret": -11.26,
+     "rank_now": 3,
+     "metric_now": 3351.8
     },
     {
      "ticker": "GOOGL",
@@ -100,10 +100,10 @@
      "rank_at_pick": 3,
      "metric_at_pick": 3628.7,
      "entry_px": 299.98,
-     "last": 291.71,
-     "ret": -2.76,
-     "rank_now": 3,
-     "metric_now": 3586.3
+     "last": 285.39,
+     "ret": -4.86,
+     "rank_now": 2,
+     "metric_now": 3508.6
     },
     {
      "ticker": "MSFT",
@@ -111,10 +111,10 @@
      "rank_at_pick": 4,
      "metric_at_pick": 3618.0,
      "entry_px": 475.46,
-     "last": 467.11,
-     "ret": -1.76,
+     "last": 450.0,
+     "ret": -5.35,
      "rank_now": 4,
-     "metric_now": 3468.8
+     "metric_now": 3341.8
     },
     {
      "ticker": "AMZN",
@@ -122,10 +122,10 @@
      "rank_at_pick": 5,
      "metric_at_pick": 2797.8,
      "entry_px": 262.48,
-     "last": 258.78,
-     "ret": -1.41,
+     "last": 254.52,
+     "ret": -3.03,
      "rank_now": 5,
-     "metric_now": 2798.2
+     "metric_now": 2752.2
     },
     {
      "ticker": "SPCX",
@@ -133,10 +133,10 @@
      "rank_at_pick": 6,
      "metric_at_pick": 1873.1,
      "entry_px": 137.5,
-     "last": 138.74,
-     "ret": 0.9,
+     "last": 132.01,
+     "ret": -3.99,
      "rank_now": 6,
-     "metric_now": 1884.2
+     "metric_now": 1792.8
     },
     {
      "ticker": "TSLA",
@@ -144,10 +144,10 @@
      "rank_at_pick": 7,
      "metric_at_pick": 1635.4,
      "entry_px": 424.46,
-     "last": 424.76,
-     "ret": 0.07,
+     "last": 410.65,
+     "ret": -3.25,
      "rank_now": 7,
-     "metric_now": 1679.0
+     "metric_now": 1623.2
     },
     {
      "ticker": "META",
@@ -155,10 +155,10 @@
      "rank_at_pick": 8,
      "metric_at_pick": 1619.3,
      "entry_px": 647.97,
-     "last": 627.51,
-     "ret": -3.16,
-     "rank_now": 9,
-     "metric_now": 1604.1
+     "last": 625.7,
+     "ret": -3.44,
+     "rank_now": 8,
+     "metric_now": 1599.4
     },
     {
      "ticker": "AVGO",
@@ -166,10 +166,10 @@
      "rank_at_pick": 9,
      "metric_at_pick": 1548.1,
      "entry_px": 341.86,
-     "last": 344.08,
-     "ret": 0.65,
-     "rank_now": 8,
-     "metric_now": 1642.5
+     "last": 317.18,
+     "ret": -7.22,
+     "rank_now": 9,
+     "metric_now": 1514.1
     },
     {
      "ticker": "WMT",
@@ -177,98 +177,98 @@
      "rank_at_pick": 10,
      "metric_at_pick": 1031.6,
      "entry_px": 127.35,
-     "last": 126.04,
-     "ret": -1.03,
+     "last": 126.76,
+     "ret": -0.46,
      "rank_now": 10,
-     "metric_now": 998.0
+     "metric_now": 1003.7
     }
    ],
    "top_now": [
     {
      "ticker": "AAPL",
      "rank": 1,
-     "metric": 5040.5,
+     "metric": 5026.2,
      "name": "Apple Inc."
     },
     {
-     "ticker": "NVDA",
+     "ticker": "GOOGL",
      "rank": 2,
-     "metric": 3635.8,
-     "name": "Nvidia"
+     "metric": 3508.6,
+     "name": "Alphabet Inc. (Class A)"
     },
     {
-     "ticker": "GOOGL",
+     "ticker": "NVDA",
      "rank": 3,
-     "metric": 3586.3,
-     "name": "Alphabet Inc. (Class A)"
+     "metric": 3351.8,
+     "name": "Nvidia"
     },
     {
      "ticker": "MSFT",
      "rank": 4,
-     "metric": 3468.8,
+     "metric": 3341.8,
      "name": "Microsoft"
     },
     {
      "ticker": "AMZN",
      "rank": 5,
-     "metric": 2798.2,
+     "metric": 2752.2,
      "name": "Amazon"
     },
     {
      "ticker": "SPCX",
      "rank": 6,
-     "metric": 1884.2,
+     "metric": 1792.8,
      "name": "SpaceX"
     },
     {
      "ticker": "TSLA",
      "rank": 7,
-     "metric": 1679.0,
+     "metric": 1623.2,
      "name": "Tesla, Inc."
     },
     {
-     "ticker": "AVGO",
+     "ticker": "META",
      "rank": 8,
-     "metric": 1642.5,
-     "name": "Broadcom"
+     "metric": 1599.4,
+     "name": "Meta Platforms"
     },
     {
-     "ticker": "META",
+     "ticker": "AVGO",
      "rank": 9,
-     "metric": 1604.1,
-     "name": "Meta Platforms"
+     "metric": 1514.1,
+     "name": "Broadcom"
     },
     {
      "ticker": "WMT",
      "rank": 10,
-     "metric": 998.0,
+     "metric": 1003.7,
      "name": "Walmart"
     },
     {
      "ticker": "MU",
      "rank": 11,
-     "metric": 863.8,
+     "metric": 825.2,
      "name": "Micron Technology"
     },
     {
      "ticker": "AMD",
      "rank": 12,
-     "metric": 811.7,
+     "metric": 746.7,
      "name": "Advanced Micro Devices"
     },
     {
      "ticker": "ASML",
      "rank": 13,
-     "metric": 527.3,
+     "metric": 510.0,
      "name": "ASML Holding"
     }
    ],
    "would_enter": [],
    "would_leave": [],
    "action": null,
-   "this_month": -1.37,
-   "since_start": -8.74,
-   "bench_since_start": -9.42,
+   "this_month": -4.46,
+   "since_start": -11.6,
+   "bench_since_start": -11.81,
    "months_closed": 2,
    "months_ahead": 2
   },
@@ -282,10 +282,10 @@
      "rank_at_pick": 1,
      "metric_at_pick": 790.7,
      "entry_px": 238.53,
-     "last": 245.96,
-     "ret": 3.11,
+     "last": 253.34,
+     "ret": 6.21,
      "rank_now": 1,
-     "metric_now": 849.5
+     "metric_now": 926.1
     },
     {
      "ticker": "MU",
@@ -293,10 +293,10 @@
      "rank_at_pick": 2,
      "metric_at_pick": 306.2,
      "entry_px": 731.58,
-     "last": 761.1,
-     "ret": 4.04,
+     "last": 727.08,
+     "ret": -0.62,
      "rank_now": 3,
-     "metric_now": 257.5
+     "metric_now": 240.0
     },
     {
      "ticker": "LITE",
@@ -304,10 +304,10 @@
      "rank_at_pick": 3,
      "metric_at_pick": 198.3,
      "entry_px": 580.35,
-     "last": 612.64,
-     "ret": 5.56,
-     "rank_now": 6,
-     "metric_now": 124.6
+     "last": 577.87,
+     "ret": -0.43,
+     "rank_now": 7,
+     "metric_now": 106.9
     },
     {
      "ticker": "AMD",
@@ -315,10 +315,10 @@
      "rank_at_pick": 4,
      "metric_at_pick": 164.4,
      "entry_px": 463.7,
-     "last": 490.43,
-     "ret": 5.76,
-     "rank_now": 5,
-     "metric_now": 124.8
+     "last": 451.14,
+     "ret": -2.71,
+     "rank_now": 4,
+     "metric_now": 124.6
     },
     {
      "ticker": "STX",
@@ -326,10 +326,10 @@
      "rank_at_pick": 5,
      "metric_at_pick": 158.8,
      "entry_px": 593.65,
-     "last": 581.69,
-     "ret": -2.01,
-     "rank_now": 4,
-     "metric_now": 128.6
+     "last": 543.12,
+     "ret": -8.51,
+     "rank_now": 5,
+     "metric_now": 116.6
     },
     {
      "ticker": "WDC",
@@ -337,10 +337,10 @@
      "rank_at_pick": 6,
      "metric_at_pick": 151.1,
      "entry_px": 337.22,
-     "last": 329.78,
-     "ret": -2.21,
-     "rank_now": 7,
-     "metric_now": 117.5
+     "last": 315.64,
+     "ret": -6.35,
+     "rank_now": 6,
+     "metric_now": 108.5
     },
     {
      "ticker": "INTC",
@@ -348,10 +348,10 @@
      "rank_at_pick": 7,
      "metric_at_pick": 150.1,
      "entry_px": 62.54,
-     "last": 63.06,
-     "ret": 0.83,
-     "rank_now": 26,
-     "metric_now": 39.3
+     "last": 58.51,
+     "ret": -6.44,
+     "rank_now": 28,
+     "metric_now": 33.2
     },
     {
      "ticker": "MRVL",
@@ -359,10 +359,10 @@
      "rank_at_pick": 8,
      "metric_at_pick": 149.3,
      "entry_px": 153.67,
-     "last": 161.45,
-     "ret": 5.06,
-     "rank_now": 9,
-     "metric_now": 85.4
+     "last": 151.91,
+     "ret": -1.15,
+     "rank_now": 11,
+     "metric_now": 59.7
     },
     {
      "ticker": "CRWD",
@@ -370,10 +370,10 @@
      "rank_at_pick": 9,
      "metric_at_pick": 108.3,
      "entry_px": 232.97,
-     "last": 271.62,
-     "ret": 16.59,
+     "last": 267.31,
+     "ret": 14.74,
      "rank_now": 8,
-     "metric_now": 89.5
+     "metric_now": 83.9
     },
     {
      "ticker": "PANW",
@@ -381,102 +381,104 @@
      "rank_at_pick": 10,
      "metric_at_pick": 105.3,
      "entry_px": 397.57,
-     "last": 461.91,
-     "ret": 16.18,
-     "rank_now": 10,
-     "metric_now": 84.4
+     "last": 466.61,
+     "ret": 17.37,
+     "rank_now": 9,
+     "metric_now": 79.7
     }
    ],
    "top_now": [
     {
      "ticker": "MRNA",
      "rank": 1,
-     "metric": 849.5,
+     "metric": 926.1,
      "name": "Moderna"
     },
     {
      "ticker": "SNDK",
      "rank": 2,
-     "metric": 448.6,
+     "metric": 433.7,
      "name": "Sandisk"
     },
     {
      "ticker": "MU",
      "rank": 3,
-     "metric": 257.5,
+     "metric": 240.0,
      "name": "Micron Technology"
     },
     {
-     "ticker": "STX",
-     "rank": 4,
-     "metric": 128.6,
-     "name": "Seagate Technology"
-    },
-    {
      "ticker": "AMD",
-     "rank": 5,
-     "metric": 124.8,
+     "rank": 4,
+     "metric": 124.6,
      "name": "Advanced Micro Devices"
     },
     {
-     "ticker": "LITE",
-     "rank": 6,
-     "metric": 124.6,
-     "name": "Lumentum"
+     "ticker": "STX",
+     "rank": 5,
+     "metric": 116.6,
+     "name": "Seagate Technology"
     },
     {
      "ticker": "WDC",
-     "rank": 7,
-     "metric": 117.5,
+     "rank": 6,
+     "metric": 108.5,
      "name": "Western Digital"
+    },
+    {
+     "ticker": "LITE",
+     "rank": 7,
+     "metric": 106.9,
+     "name": "Lumentum"
     },
     {
      "ticker": "CRWD",
      "rank": 8,
-     "metric": 89.5,
+     "metric": 83.9,
      "name": "CrowdStrike"
     },
     {
-     "ticker": "MRVL",
-     "rank": 9,
-     "metric": 85.4,
-     "name": "Marvell Technology"
-    },
-    {
      "ticker": "PANW",
-     "rank": 10,
-     "metric": 84.4,
+     "rank": 9,
+     "metric": 79.7,
      "name": "Palo Alto Networks"
     },
     {
      "ticker": "TXN",
-     "rank": 11,
-     "metric": 82.2,
+     "rank": 10,
+     "metric": 74.3,
      "name": "Texas Instruments"
     },
     {
-     "ticker": "ALAB",
-     "rank": 12,
-     "metric": 63.4,
-     "name": "Astera Labs"
+     "ticker": "MRVL",
+     "rank": 11,
+     "metric": 59.7,
+     "name": "Marvell Technology"
     },
     {
-     "ticker": "NBIS",
+     "ticker": "FTNT",
+     "rank": 12,
+     "metric": 56.3,
+     "name": "Fortinet"
+    },
+    {
+     "ticker": "ADI",
      "rank": 13,
-     "metric": 57.2,
-     "name": "Nebius Group"
+     "metric": 47.8,
+     "name": "Analog Devices"
     }
    ],
    "would_enter": [
-    "SNDK"
+    "SNDK",
+    "TXN"
    ],
    "would_leave": [
-    "INTC"
+    "INTC",
+    "MRVL"
    ],
    "action": null,
-   "this_month": 5.25,
-   "since_start": -35.18,
-   "bench_since_start": -9.42,
+   "this_month": 1.17,
+   "since_start": -37.69,
+   "bench_since_start": -11.81,
    "months_closed": 2,
    "months_ahead": 0
   }
@@ -832,11 +834,11 @@
      }
     ]
    },
-   "through": "2026-12-03",
+   "through": "2026-12-04",
    "ret": {
-    "SIZE": -1.37,
-    "MOM": 5.25,
-    "QQQ": 0.32
+    "SIZE": -4.46,
+    "MOM": 1.17,
+    "QQQ": -2.33
    }
   }
  ],
