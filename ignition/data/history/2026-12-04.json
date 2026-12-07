@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-04",
- "scanned_at": "2026-12-04 22:00 ET",
+ "scanned_at": "2026-12-07 15:29 ET",
  "summary": {
   "open": 26,
   "by_status": {
@@ -45,22 +45,12 @@
    "BURL",
    "ILMN",
    "JAZZ",
-   "SITM",
    "VIAV"
   ],
-  "since": "2026-12-03",
-  "new_events": [
-   {
-    "date": "2026-12-04",
-    "ticker": "BURL",
-    "type": "SELL",
-    "detail": "closed 226.51 below pre-ignition base 227.28"
-   }
-  ],
+  "since": "2026-12-04",
+  "new_events": [],
   "new_fires": [],
-  "new_sells": [
-   "BURL"
-  ],
+  "new_sells": [],
   "new_expired": [],
   "new_checkpoints": [],
   "checkpoint_open": [
@@ -87,7 +77,7 @@
    "ROKU",
    "VAL"
   ],
-  "kept_closed": 1,
+  "kept_closed": 4,
   "cap_review": [
    "LITE"
   ]
