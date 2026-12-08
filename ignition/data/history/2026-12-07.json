@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-07",
- "scanned_at": "2026-12-07 19:13 ET",
+ "scanned_at": "2026-12-08 02:15 ET",
  "summary": {
   "open": 25,
   "by_status": {
@@ -45,9 +45,10 @@
    "BURL",
    "ILMN",
    "JAZZ",
+   "SITM",
    "VIAV"
   ],
-  "since": "2026-12-04",
+  "since": "2026-12-07",
   "new_events": [],
   "new_fires": [],
   "new_sells": [],
@@ -77,7 +78,7 @@
    "ROKU",
    "VAL"
   ],
-  "kept_closed": 4,
+  "kept_closed": 1,
   "cap_review": [
    "LITE"
   ]
