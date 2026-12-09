@@ -1,7 +1,7 @@
 {
  "version": 2,
  "asof": "2026-12-08",
- "scanned_at": "2026-12-08 17:10 ET",
+ "scanned_at": "2026-12-09 01:02 ET",
  "universe": 903,
  "ledger_start": "2025-01-02",
  "rule": {
@@ -104,7 +104,7 @@
    "SITM",
    "VIAV"
   ],
-  "since": "2026-12-07",
+  "since": "2026-12-08",
   "new_events": [],
   "new_fires": [],
   "new_sells": [],
@@ -2757,7 +2757,7 @@
    "ticker": "MKSI",
    "fired": "2026-02-11",
    "fire_close": 258.03,
-   "fire_r5": 17.8,
+   "fire_r5": 17.7,
    "fire_volr": 1.6,
    "gap": false,
    "gap_day": "2026-02-06",
@@ -5337,7 +5337,7 @@
    "date": "2026-02-11",
    "ticker": "MKSI",
    "type": "FIRE",
-   "detail": "+17.8% week on 1.6x volume"
+   "detail": "+17.7% week on 1.6x volume"
   },
   {
    "date": "2026-02-12",
@@ -6372,7 +6372,7 @@
    "price": 471.11,
    "r63": 40.6,
    "rs63": 40.0,
-   "volr": 1.32,
+   "volr": 1.33,
    "pct_from_hi": 0.0
   },
   {
@@ -6404,7 +6404,7 @@
    "price": 92.9,
    "r63": 38.2,
    "rs63": 37.5,
-   "volr": 0.75,
+   "volr": 0.76,
    "pct_from_hi": -1.2
   },
   {
@@ -6412,7 +6412,7 @@
    "price": 88.76,
    "r63": 37.7,
    "rs63": 37.1,
-   "volr": 0.93,
+   "volr": 0.94,
    "pct_from_hi": 0.0
   }
  ],
@@ -6427,7 +6427,7 @@
   {
    "ticker": "PANW",
    "r5": 18.5,
-   "volr": 1.32,
+   "volr": 1.33,
    "price": 471.11,
    "short": "volume"
   }
