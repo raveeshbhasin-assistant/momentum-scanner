@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-09",
- "scanned_at": "2026-12-09 16:59 ET",
+ "scanned_at": "2026-12-09 21:34 ET",
  "summary": {
   "open": 25,
   "by_status": {
@@ -19,7 +19,7 @@
   },
   "open_positions": {
    "n": 25,
-   "avg": 35.4,
+   "avg": 35.5,
    "median": 17.9,
    "pct_up": 72.0
   },
@@ -48,7 +48,7 @@
    "SITM",
    "VIAV"
   ],
-  "since": "2026-12-08",
+  "since": "2026-12-09",
   "new_events": [],
   "new_fires": [],
   "new_sells": [],
@@ -399,7 +399,7 @@
   {
    "ticker": "HPE",
    "fired": "2026-06-03",
-   "fire_close": 54.85,
+   "fire_close": 54.65,
    "fire_r5": 48.3,
    "fire_volr": 1.57,
    "gap": false,
@@ -409,9 +409,9 @@
    "pinned": false,
    "pin_sessions": null,
    "pin_dev": null,
-   "base": 37.0,
+   "base": 36.86,
    "entry_date": "2026-06-04",
-   "entry": 52.71,
+   "entry": 52.52,
    "refires": 0,
    "last_fire": "2026-06-05",
    "last_refire": null,
@@ -423,14 +423,14 @@
    "checkpoint_ret": null,
    "checkpoint_exit": null,
    "price": 47.15,
-   "to_stop": -21.5,
+   "to_stop": -21.8,
    "tolerance": false,
-   "peak": 73.46,
+   "peak": 73.2,
    "sessions_since_fire": 129,
    "status": "EDGE_EXPIRED",
-   "ret": -10.5,
+   "ret": -10.2,
    "peak_ret": 39.4,
-   "whatif_ret": -10.5,
+   "whatif_ret": -10.2,
    "held": 130,
    "weight_x": 0.65,
    "cap_trim": null
