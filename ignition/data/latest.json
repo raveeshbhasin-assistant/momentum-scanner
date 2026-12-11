@@ -1,7 +1,7 @@
 {
  "version": 2,
  "asof": "2026-12-10",
- "scanned_at": "2026-12-10 18:44 ET",
+ "scanned_at": "2026-12-10 23:00 ET",
  "universe": 903,
  "ledger_start": "2025-01-02",
  "rule": {
@@ -104,7 +104,7 @@
    "SITM",
    "VIAV"
   ],
-  "since": "2026-12-09",
+  "since": "2026-12-10",
   "new_events": [],
   "new_fires": [],
   "new_sells": [],
@@ -2757,7 +2757,7 @@
    "ticker": "MKSI",
    "fired": "2026-02-11",
    "fire_close": 258.03,
-   "fire_r5": 17.8,
+   "fire_r5": 17.7,
    "fire_volr": 1.6,
    "gap": false,
    "gap_day": "2026-02-06",
@@ -5337,7 +5337,7 @@
    "date": "2026-02-11",
    "ticker": "MKSI",
    "type": "FIRE",
-   "detail": "+17.8% week on 1.6x volume"
+   "detail": "+17.7% week on 1.6x volume"
   },
   {
    "date": "2026-02-12",
@@ -6299,7 +6299,7 @@
    "ticker": "MRNA",
    "price": 238.7,
    "r63": 65.8,
-   "rs63": 67.9,
+   "rs63": 67.8,
    "volr": 0.58,
    "pct_from_hi": -11.3
   },
@@ -6307,7 +6307,7 @@
    "ticker": "SN",
    "price": 246.83,
    "r63": 53.5,
-   "rs63": 55.6,
+   "rs63": 55.5,
    "volr": 1.38,
    "pct_from_hi": -6.6
   },
@@ -6331,7 +6331,7 @@
    "ticker": "BAH",
    "price": 109.76,
    "r63": 45.6,
-   "rs63": 47.7,
+   "rs63": 47.6,
    "volr": 1.07,
    "pct_from_hi": 0.0
   },
@@ -6347,7 +6347,7 @@
    "ticker": "IDXX",
    "price": 707.59,
    "r63": 40.2,
-   "rs63": 42.3,
+   "rs63": 42.2,
    "volr": 0.83,
    "pct_from_hi": -2.4
   },
@@ -6355,7 +6355,7 @@
    "ticker": "BIIB",
    "price": 301.41,
    "r63": 38.8,
-   "rs63": 40.9,
+   "rs63": 40.8,
    "volr": 1.17,
    "pct_from_hi": -2.2
   },
@@ -6363,8 +6363,8 @@
    "ticker": "EXPO",
    "price": 91.9,
    "r63": 37.2,
-   "rs63": 39.3,
-   "volr": 0.79,
+   "rs63": 39.2,
+   "volr": 0.8,
    "pct_from_hi": -2.3
   },
   {
