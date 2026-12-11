@@ -1,7 +1,7 @@
 {
  "version": 1,
- "asof": "2026-12-10",
- "run_at": "2026-12-11T11:09Z",
+ "asof": "2026-12-11",
+ "run_at": "2026-12-11T23:59Z",
  "rule": {
   "lookback": 5,
   "drop_pct": -3.0,
@@ -95,14 +95,14 @@
   {
    "ticker": "SPY",
    "name": "S&P 500",
-   "close": 703.5,
-   "r5": -4.83,
-   "sma": 735.26,
-   "vs_sma": -4.32,
+   "close": 705.29,
+   "r5": -3.13,
+   "sma": 735.34,
+   "vs_sma": -4.09,
    "above_sma": false,
    "status": "OFF",
    "to_trigger": null,
-   "next_trigger_close": 706.24,
+   "next_trigger_close": 699.51,
    "sessions_held": null,
    "sessions_left": null,
    "open_ret": null
@@ -110,14 +110,14 @@
   {
    "ticker": "QQQ",
    "name": "Nasdaq-100",
-   "close": 632.6,
-   "r5": -5.89,
-   "sma": 685.95,
-   "vs_sma": -7.78,
+   "close": 640.57,
+   "r5": -2.11,
+   "sma": 686.11,
+   "vs_sma": -6.64,
    "above_sma": false,
    "status": "OFF",
    "to_trigger": null,
-   "next_trigger_close": 634.78,
+   "next_trigger_close": 624.84,
    "sessions_held": null,
    "sessions_left": null,
    "open_ret": null
@@ -125,14 +125,14 @@
   {
    "ticker": "IWM",
    "name": "Russell 2000",
-   "close": 264.13,
+   "close": 263.25,
    "r5": -4.55,
-   "sma": 280.08,
-   "vs_sma": -5.7,
+   "sma": 280.07,
+   "vs_sma": -6.01,
    "above_sma": false,
    "status": "OFF",
    "to_trigger": null,
-   "next_trigger_close": 267.53,
+   "next_trigger_close": 263.3,
    "sessions_held": null,
    "sessions_left": null,
    "open_ret": null
@@ -140,14 +140,14 @@
   {
    "ticker": "DIA",
    "name": "Dow Jones Industrial Average",
-   "close": 491.58,
-   "r5": -3.94,
-   "sma": 508.19,
-   "vs_sma": -3.27,
+   "close": 490.21,
+   "r5": -3.42,
+   "sma": 508.16,
+   "vs_sma": -3.53,
    "above_sma": false,
    "status": "OFF",
    "to_trigger": null,
-   "next_trigger_close": 492.33,
+   "next_trigger_close": 489.29,
    "sessions_held": null,
    "sessions_left": null,
    "open_ret": null
@@ -155,14 +155,14 @@
   {
    "ticker": "MDY",
    "name": "S&P MidCap 400",
-   "close": 644.9,
-   "r5": -4.53,
-   "sma": 668.87,
-   "vs_sma": -3.58,
+   "close": 645.45,
+   "r5": -4.02,
+   "sma": 668.8,
+   "vs_sma": -3.49,
    "above_sma": false,
    "status": "OFF",
    "to_trigger": null,
-   "next_trigger_close": 652.32,
+   "next_trigger_close": 642.2,
    "sessions_held": null,
    "sessions_left": null,
    "open_ret": null
@@ -170,14 +170,14 @@
   {
    "ticker": "IJR",
    "name": "S&P SmallCap 600",
-   "close": 133.11,
-   "r5": -4.17,
-   "sma": 138.36,
-   "vs_sma": -3.8,
+   "close": 132.89,
+   "r5": -4.13,
+   "sma": 138.37,
+   "vs_sma": -3.96,
    "above_sma": false,
    "status": "OFF",
    "to_trigger": null,
-   "next_trigger_close": 134.45,
+   "next_trigger_close": 132.42,
    "sessions_held": null,
    "sessions_left": null,
    "open_ret": null
@@ -185,14 +185,14 @@
   {
    "ticker": "VTI",
    "name": "Total US stock market",
-   "close": 347.49,
-   "r5": -4.76,
-   "sma": 362.42,
-   "vs_sma": -4.12,
+   "close": 348.38,
+   "r5": -3.2,
+   "sma": 362.46,
+   "vs_sma": -3.88,
    "above_sma": false,
    "status": "OFF",
    "to_trigger": null,
-   "next_trigger_close": 349.1,
+   "next_trigger_close": 345.42,
    "sessions_held": null,
    "sessions_left": null,
    "open_ret": null
@@ -200,17 +200,17 @@
   {
    "ticker": "RSP",
    "name": "S&P 500, equal weight",
-   "close": 212.25,
-   "r5": -3.5,
-   "sma": 210.16,
-   "vs_sma": 1.0,
+   "close": 211.91,
+   "r5": -3.58,
+   "sma": 210.19,
+   "vs_sma": 0.82,
    "above_sma": true,
-   "status": "SIGNAL",
+   "status": "HOLDING",
    "to_trigger": null,
-   "next_trigger_close": 213.19,
-   "sessions_held": 0,
-   "sessions_left": 5,
-   "open_ret": null
+   "next_trigger_close": 211.25,
+   "sessions_held": 1,
+   "sessions_left": 4,
+   "open_ret": -0.3
   }
  ],
  "trades": [
@@ -459,22 +459,20 @@
    "r5_at_signal": -3.5,
    "close_at_signal": 212.25,
    "sma_at_signal": 210.16,
-   "entry": null,
-   "entry_px": null,
+   "entry": "2026-12-11",
+   "entry_px": 212.46,
    "exit": null,
    "exit_px": null,
    "ret": null,
-   "sessions_held": 0,
-   "last_close": 212.25,
-   "open_ret": null,
-   "status": "NEW"
+   "sessions_held": 1,
+   "last_close": 211.91,
+   "open_ret": -0.3,
+   "status": "OPEN"
   }
  ],
  "summary": {
   "since": "2026-12-10",
-  "new_signals": [
-   "RSP"
-  ],
+  "new_signals": [],
   "new_exits": [],
   "open": 1,
   "all": {
@@ -502,9 +500,9 @@
    "worst": -2.59
   },
   "base": {
-   "n": 872,
-   "hit": 40.1,
-   "avg": -0.32
+   "n": 880,
+   "hit": 39.8,
+   "avg": -0.35
   }
  }
 }
