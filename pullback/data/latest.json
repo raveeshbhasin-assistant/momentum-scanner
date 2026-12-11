@@ -1,7 +1,7 @@
 {
  "version": 1,
  "asof": "2026-12-10",
- "run_at": "2026-12-10T23:38Z",
+ "run_at": "2026-12-11T11:09Z",
  "rule": {
   "lookback": 5,
   "drop_pct": -3.0,
@@ -471,7 +471,7 @@
   }
  ],
  "summary": {
-  "since": "2026-12-09",
+  "since": "2026-12-10",
   "new_signals": [
    "RSP"
   ],
