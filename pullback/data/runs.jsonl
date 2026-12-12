@@ -92,3 +92,4 @@
 {"run_at": "2026-12-10T23:38Z", "asof": "2026-12-10", "since": "2026-12-09", "signals": ["RSP"], "exits": [], "open": 1, "closed": 14}
 {"run_at": "2026-12-11T11:09Z", "asof": "2026-12-10", "since": "2026-12-10", "signals": ["RSP"], "exits": [], "open": 1, "closed": 14}
 {"run_at": "2026-12-11T23:59Z", "asof": "2026-12-11", "since": "2026-12-10", "signals": [], "exits": [], "open": 1, "closed": 14}
+{"run_at": "2026-12-12T11:30Z", "asof": "2026-12-11", "since": "2026-12-11", "signals": [], "exits": [], "open": 1, "closed": 14}
