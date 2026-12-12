@@ -1,7 +1,7 @@
 {
  "version": 2,
  "asof": "2026-12-11",
- "scanned_at": "2026-12-11 19:07 ET",
+ "scanned_at": "2026-12-11 22:53 ET",
  "universe": 903,
  "ledger_start": "2025-01-02",
  "rule": {
@@ -104,7 +104,7 @@
    "SITM",
    "VIAV"
   ],
-  "since": "2026-12-10",
+  "since": "2026-12-11",
   "new_events": [],
   "new_fires": [],
   "new_sells": [],
@@ -6372,7 +6372,7 @@
    "price": 93.28,
    "r63": 35.3,
    "rs63": 37.3,
-   "volr": 0.82,
+   "volr": 0.83,
    "pct_from_hi": -0.8
   },
   {
@@ -6411,8 +6411,8 @@
    "ticker": "REGN",
    "price": 1041.1,
    "r63": 31.3,
-   "rs63": 33.4,
-   "volr": 1.06,
+   "rs63": 33.3,
+   "volr": 1.07,
    "pct_from_hi": -1.8
   }
  ],
