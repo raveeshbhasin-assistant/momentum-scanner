@@ -1,7 +1,7 @@
 {
  "version": 2,
  "asof": "2026-12-14",
- "scanned_at": "2026-12-14 22:07 ET",
+ "scanned_at": "2026-12-15 03:08 ET",
  "universe": 903,
  "ledger_start": "2025-01-02",
  "rule": {
@@ -104,7 +104,7 @@
    "SITM",
    "VIAV"
   ],
-  "since": "2026-12-11",
+  "since": "2026-12-14",
   "new_events": [],
   "new_fires": [],
   "new_sells": [],
