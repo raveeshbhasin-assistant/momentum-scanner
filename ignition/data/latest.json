@@ -1,7 +1,7 @@
 {
  "version": 2,
  "asof": "2026-12-15",
- "scanned_at": "2026-12-16 12:46 ET",
+ "scanned_at": "2026-12-16 15:07 ET",
  "universe": 903,
  "ledger_start": "2025-01-02",
  "rule": {
@@ -103,7 +103,7 @@
    "SITM",
    "VIAV"
   ],
-  "since": "2026-12-14",
+  "since": "2026-12-15",
   "new_events": [],
   "new_fires": [],
   "new_sells": [],
@@ -133,7 +133,7 @@
    "ROKU",
    "VAL"
   ],
-  "kept_closed": 2,
+  "kept_closed": 1,
   "cap_review": [
    "LITE"
   ]
@@ -371,6 +371,45 @@
    "whatif_ret": -10.6,
    "held": 7,
    "weight_x": 0.67,
+   "cap_trim": null
+  },
+  {
+   "ticker": "AMKR",
+   "fired": "2025-11-03",
+   "fire_close": 37.48,
+   "fire_r5": 14.0,
+   "fire_volr": 1.59,
+   "gap": true,
+   "gap_day": "2025-11-03",
+   "gap_ret": 17.2,
+   "gap_share": 122.6,
+   "pinned": false,
+   "pin_sessions": null,
+   "pin_dev": null,
+   "base": 32.86,
+   "entry_date": "2025-11-04",
+   "entry": 35.32,
+   "refires": 0,
+   "last_fire": "2025-11-03",
+   "last_refire": null,
+   "exit_date": "2025-11-14",
+   "exit": 30.23,
+   "exit_reason": "IGNITION_FAILED",
+   "sell_signal": "2025-11-13",
+   "checkpoint": null,
+   "checkpoint_ret": null,
+   "checkpoint_exit": null,
+   "price": null,
+   "to_stop": null,
+   "tolerance": false,
+   "peak": 37.48,
+   "sessions_since_fire": 8,
+   "status": "CLOSED",
+   "ret": -14.4,
+   "peak_ret": 6.1,
+   "whatif_ret": -14.4,
+   "held": 8,
+   "weight_x": null,
    "cap_trim": null
   },
   {
@@ -2717,7 +2756,7 @@
    "ticker": "MKSI",
    "fired": "2026-02-11",
    "fire_close": 258.03,
-   "fire_r5": 17.8,
+   "fire_r5": 17.7,
    "fire_volr": 1.6,
    "gap": false,
    "gap_day": "2026-02-06",
@@ -4313,46 +4352,6 @@
    "cap_trim": null
   },
   {
-   "ticker": "AMKR",
-   "fired": "2025-11-03",
-   "fire_close": 37.48,
-   "fire_r5": 14.0,
-   "fire_volr": 1.59,
-   "gap": true,
-   "gap_day": "2025-11-03",
-   "gap_ret": 17.2,
-   "gap_share": 122.6,
-   "pinned": false,
-   "pin_sessions": null,
-   "pin_dev": null,
-   "base": 32.86,
-   "entry_date": "2025-11-04",
-   "entry": 35.32,
-   "refires": 0,
-   "last_fire": "2025-11-03",
-   "last_refire": null,
-   "exit_date": "2025-11-14",
-   "exit": 30.23,
-   "exit_reason": "IGNITION_FAILED",
-   "sell_signal": "2025-11-13",
-   "checkpoint": null,
-   "checkpoint_ret": null,
-   "checkpoint_exit": null,
-   "price": null,
-   "to_stop": null,
-   "tolerance": false,
-   "peak": 37.48,
-   "sessions_since_fire": 8,
-   "status": "CLOSED",
-   "ret": -14.4,
-   "peak_ret": 6.1,
-   "whatif_ret": -14.4,
-   "held": 8,
-   "weight_x": null,
-   "cap_trim": null,
-   "kept": "no longer reproduced by the price rebuild; recorded exit kept"
-  },
-  {
    "ticker": "VAL",
    "fired": "2026-02-10",
    "fire_close": 79.81,
@@ -5065,6 +5064,12 @@
   },
   {
    "date": "2025-11-03",
+   "ticker": "AMKR",
+   "type": "FIRE",
+   "detail": "+14.0% week on 1.59x volume"
+  },
+  {
+   "date": "2025-11-03",
    "ticker": "VIAV",
    "type": "FIRE",
    "detail": "+25.7% week on 1.57x volume"
@@ -5086,6 +5091,12 @@
    "ticker": "MP",
    "type": "EDGE_EXPIRED",
    "detail": "63 sessions since last fire"
+  },
+  {
+   "date": "2025-11-13",
+   "ticker": "AMKR",
+   "type": "SELL",
+   "detail": "closed 31.64 below pre-ignition base 32.86"
   },
   {
    "date": "2025-11-13",
@@ -5325,7 +5336,7 @@
    "date": "2026-02-11",
    "ticker": "MKSI",
    "type": "FIRE",
-   "detail": "+17.8% week on 1.6x volume"
+   "detail": "+17.7% week on 1.6x volume"
   },
   {
    "date": "2026-02-12",
@@ -6351,7 +6362,7 @@
    "ticker": "BAH",
    "price": 103.9,
    "r63": 33.4,
-   "rs63": 36.4,
+   "rs63": 36.5,
    "volr": 1.09,
    "pct_from_hi": -5.3
   },
@@ -6375,7 +6386,7 @@
    "ticker": "HAS",
    "price": 116.12,
    "r63": 30.8,
-   "rs63": 33.8,
+   "rs63": 33.9,
    "volr": 1.16,
    "pct_from_hi": -5.8
   },
@@ -6391,7 +6402,7 @@
    "ticker": "OPCH",
    "price": 31.47,
    "r63": 28.6,
-   "rs63": 31.6,
+   "rs63": 31.7,
    "volr": 0.83,
    "pct_from_hi": -14.0
   },
@@ -6399,7 +6410,7 @@
    "ticker": "CCL",
    "price": 28.31,
    "r63": 27.3,
-   "rs63": 30.3,
+   "rs63": 30.4,
    "volr": 0.78,
    "pct_from_hi": -14.9
   }

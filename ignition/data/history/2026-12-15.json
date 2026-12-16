@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-15",
- "scanned_at": "2026-12-16 12:46 ET",
+ "scanned_at": "2026-12-16 15:07 ET",
  "summary": {
   "open": 25,
   "by_status": {
@@ -47,7 +47,7 @@
    "SITM",
    "VIAV"
   ],
-  "since": "2026-12-14",
+  "since": "2026-12-15",
   "new_events": [],
   "new_fires": [],
   "new_sells": [],
@@ -77,7 +77,7 @@
    "ROKU",
    "VAL"
   ],
-  "kept_closed": 2,
+  "kept_closed": 1,
   "cap_review": [
    "LITE"
   ]
