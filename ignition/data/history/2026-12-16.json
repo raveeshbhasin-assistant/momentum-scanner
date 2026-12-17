@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-16",
- "scanned_at": "2026-12-16 21:34 ET",
+ "scanned_at": "2026-12-17 08:57 ET",
  "summary": {
   "open": 25,
   "by_status": {
@@ -48,19 +48,10 @@
    "SITM",
    "VIAV"
   ],
-  "since": "2026-12-15",
-  "new_events": [
-   {
-    "date": "2026-12-16",
-    "ticker": "CYTK",
-    "type": "SELL",
-    "detail": "closed 48.41 below pre-ignition base 48.55"
-   }
-  ],
+  "since": "2026-12-16",
+  "new_events": [],
   "new_fires": [],
-  "new_sells": [
-   "CYTK"
-  ],
+  "new_sells": [],
   "new_expired": [],
   "new_checkpoints": [],
   "checkpoint_open": [

@@ -1,7 +1,7 @@
 {
  "version": 2,
  "asof": "2026-12-16",
- "scanned_at": "2026-12-16 21:34 ET",
+ "scanned_at": "2026-12-17 08:57 ET",
  "universe": 903,
  "ledger_start": "2025-01-02",
  "rule": {
@@ -104,19 +104,10 @@
    "SITM",
    "VIAV"
   ],
-  "since": "2026-12-15",
-  "new_events": [
-   {
-    "date": "2026-12-16",
-    "ticker": "CYTK",
-    "type": "SELL",
-    "detail": "closed 48.41 below pre-ignition base 48.55"
-   }
-  ],
+  "since": "2026-12-16",
+  "new_events": [],
   "new_fires": [],
-  "new_sells": [
-   "CYTK"
-  ],
+  "new_sells": [],
   "new_expired": [],
   "new_checkpoints": [],
   "checkpoint_open": [
@@ -6362,7 +6353,7 @@
    "ticker": "EXPO",
    "price": 92.3,
    "r63": 35.8,
-   "rs63": 38.5,
+   "rs63": 38.6,
    "volr": 0.87,
    "pct_from_hi": -1.9
   },
