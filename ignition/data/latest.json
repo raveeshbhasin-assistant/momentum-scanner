@@ -1,7 +1,7 @@
 {
  "version": 2,
  "asof": "2026-12-17",
- "scanned_at": "2026-12-18 08:36 ET",
+ "scanned_at": "2026-12-18 11:34 ET",
  "universe": 903,
  "ledger_start": "2025-01-02",
  "rule": {
@@ -2795,7 +2795,7 @@
    "ticker": "MKSI",
    "fired": "2026-02-11",
    "fire_close": 258.03,
-   "fire_r5": 17.8,
+   "fire_r5": 17.7,
    "fire_volr": 1.6,
    "gap": false,
    "gap_day": "2026-02-06",
@@ -5375,7 +5375,7 @@
    "date": "2026-02-11",
    "ticker": "MKSI",
    "type": "FIRE",
-   "detail": "+17.8% week on 1.6x volume"
+   "detail": "+17.7% week on 1.6x volume"
   },
   {
    "date": "2026-02-12",
@@ -6387,7 +6387,7 @@
    "ticker": "IDXX",
    "price": 706.9,
    "r63": 38.2,
-   "rs63": 38.9,
+   "rs63": 38.8,
    "volr": 0.85,
    "pct_from_hi": -2.5
   },
@@ -6403,7 +6403,7 @@
    "ticker": "VVV",
    "price": 36.6,
    "r63": 36.8,
-   "rs63": 37.5,
+   "rs63": 37.4,
    "volr": 1.32,
    "pct_from_hi": -9.1
   },
@@ -6435,7 +6435,7 @@
    "ticker": "ANF",
    "price": 182.29,
    "r63": 34.3,
-   "rs63": 35.0,
+   "rs63": 34.9,
    "volr": 1.06,
    "pct_from_hi": -4.7
   },
@@ -6451,7 +6451,7 @@
    "ticker": "BAH",
    "price": 102.08,
    "r63": 33.4,
-   "rs63": 34.1,
+   "rs63": 34.0,
    "volr": 1.15,
    "pct_from_hi": -7.0
   },
@@ -6467,7 +6467,7 @@
    "ticker": "CLX",
    "price": 108.75,
    "r63": 32.8,
-   "rs63": 33.5,
+   "rs63": 33.4,
    "volr": 0.74,
    "pct_from_hi": -11.1
   }
