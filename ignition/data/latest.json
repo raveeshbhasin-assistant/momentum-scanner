@@ -1,7 +1,7 @@
 {
  "version": 2,
  "asof": "2026-12-17",
- "scanned_at": "2026-12-17 19:56 ET",
+ "scanned_at": "2026-12-18 08:36 ET",
  "universe": 903,
  "ledger_start": "2025-01-02",
  "rule": {
@@ -104,29 +104,12 @@
    "SITM",
    "VIAV"
   ],
-  "since": "2026-12-16",
-  "new_events": [
-   {
-    "date": "2026-12-17",
-    "ticker": "FFIV",
-    "type": "FIRE",
-    "detail": "+14.1% week on 1.61x volume"
-   },
-   {
-    "date": "2026-12-17",
-    "ticker": "NTAP",
-    "type": "CHECKPOINT",
-    "detail": "138 sessions in, up +4.8% (under +30%): 6-month take-profit review"
-   }
-  ],
-  "new_fires": [
-   "FFIV"
-  ],
+  "since": "2026-12-17",
+  "new_events": [],
+  "new_fires": [],
   "new_sells": [],
   "new_expired": [],
-  "new_checkpoints": [
-   "NTAP"
-  ],
+  "new_checkpoints": [],
   "checkpoint_open": [
    "DAL",
    "EXPE",
@@ -511,7 +494,7 @@
   {
    "ticker": "ARES",
    "fired": "2025-04-11",
-   "fire_close": 130.56,
+   "fire_close": 129.12,
    "fire_r5": 16.7,
    "fire_volr": 1.86,
    "gap": true,
@@ -521,23 +504,23 @@
    "pinned": false,
    "pin_sessions": null,
    "pin_dev": null,
-   "base": 111.89,
+   "base": 110.65,
    "entry_date": "2025-04-14",
-   "entry": 133.69,
+   "entry": 132.22,
    "refires": 0,
    "last_fire": "2025-04-11",
    "last_refire": null,
    "exit_date": "2026-02-24",
-   "exit": 110.0,
+   "exit": 108.79,
    "exit_reason": "IGNITION_FAILED",
    "sell_signal": "2026-02-23",
    "checkpoint": "2025-10-14",
    "checkpoint_ret": 7.4,
-   "checkpoint_exit": 147.38,
+   "checkpoint_exit": 145.76,
    "price": null,
    "to_stop": null,
    "tolerance": false,
-   "peak": 183.95,
+   "peak": 181.92,
    "sessions_since_fire": 216,
    "status": "CLOSED",
    "ret": -17.7,
@@ -1308,7 +1291,7 @@
    "last_fire": "2026-05-11",
    "last_refire": "2026-05-11",
    "exit_date": "2026-12-17",
-   "exit": 48.82,
+   "exit": 48.63,
    "exit_reason": "IGNITION_FAILED",
    "sell_signal": "2026-12-16",
    "checkpoint": "2026-04-02",
@@ -1320,7 +1303,7 @@
    "peak": 87.26,
    "sessions_since_fire": 152,
    "status": "CLOSED",
-   "ret": -11.4,
+   "ret": -11.8,
    "peak_ret": 58.3,
    "whatif_ret": 19.9,
    "held": 305,
@@ -2733,7 +2716,7 @@
   {
    "ticker": "LUV",
    "fired": "2025-03-17",
-   "fire_close": 31.21,
+   "fire_close": 31.07,
    "fire_r5": 14.7,
    "fire_volr": 1.57,
    "gap": false,
@@ -2743,14 +2726,14 @@
    "pinned": false,
    "pin_sessions": null,
    "pin_dev": null,
-   "base": 27.21,
+   "base": 27.09,
    "entry_date": "2025-03-18",
-   "entry": 31.4,
+   "entry": 31.26,
    "refires": 0,
    "last_fire": "2025-03-17",
    "last_refire": null,
    "exit_date": "2025-04-07",
-   "exit": 24.37,
+   "exit": 24.27,
    "exit_reason": "IGNITION_FAILED",
    "sell_signal": "2025-04-04",
    "checkpoint": null,
@@ -2759,7 +2742,7 @@
    "price": null,
    "to_stop": null,
    "tolerance": false,
-   "peak": 33.84,
+   "peak": 33.7,
    "sessions_since_fire": 14,
    "status": "CLOSED",
    "ret": -22.4,
@@ -4726,7 +4709,7 @@
    "date": "2025-04-04",
    "ticker": "LUV",
    "type": "SELL",
-   "detail": "closed 25.13 below pre-ignition base 27.21"
+   "detail": "closed 25.02 below pre-ignition base 27.09"
   },
   {
    "date": "2025-04-04",
@@ -5440,7 +5423,7 @@
    "date": "2026-02-23",
    "ticker": "ARES",
    "type": "SELL",
-   "detail": "closed 110.73 below pre-ignition base 111.89"
+   "detail": "closed 109.51 below pre-ignition base 110.65"
   },
   {
    "date": "2026-02-24",
@@ -6388,7 +6371,7 @@
    "ticker": "FCN",
    "price": 206.19,
    "r63": 46.0,
-   "rs63": 46.8,
+   "rs63": 46.7,
    "volr": 0.84,
    "pct_from_hi": -3.8
   },
@@ -6396,7 +6379,7 @@
    "ticker": "PTC",
    "price": 196.69,
    "r63": 44.7,
-   "rs63": 45.5,
+   "rs63": 45.4,
    "volr": 0.68,
    "pct_from_hi": -0.1
   },

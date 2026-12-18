@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-17",
- "scanned_at": "2026-12-17 19:56 ET",
+ "scanned_at": "2026-12-18 08:36 ET",
  "summary": {
   "open": 25,
   "by_status": {
@@ -48,29 +48,12 @@
    "SITM",
    "VIAV"
   ],
-  "since": "2026-12-16",
-  "new_events": [
-   {
-    "date": "2026-12-17",
-    "ticker": "FFIV",
-    "type": "FIRE",
-    "detail": "+14.1% week on 1.61x volume"
-   },
-   {
-    "date": "2026-12-17",
-    "ticker": "NTAP",
-    "type": "CHECKPOINT",
-    "detail": "138 sessions in, up +4.8% (under +30%): 6-month take-profit review"
-   }
-  ],
-  "new_fires": [
-   "FFIV"
-  ],
+  "since": "2026-12-17",
+  "new_events": [],
+  "new_fires": [],
   "new_sells": [],
   "new_expired": [],
-  "new_checkpoints": [
-   "NTAP"
-  ],
+  "new_checkpoints": [],
   "checkpoint_open": [
    "DAL",
    "EXPE",
