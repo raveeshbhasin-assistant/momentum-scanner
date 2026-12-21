@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-18",
- "scanned_at": "2026-12-18 19:51 ET",
+ "scanned_at": "2026-12-21 11:34 ET",
  "summary": {
   "open": 25,
   "by_status": {
@@ -48,7 +48,7 @@
    "SITM",
    "VIAV"
   ],
-  "since": "2026-12-17",
+  "since": "2026-12-18",
   "new_events": [],
   "new_fires": [],
   "new_sells": [],
@@ -616,7 +616,7 @@
    "sell_signal": null,
    "checkpoint": "2026-12-17",
    "checkpoint_ret": 4.8,
-   "checkpoint_exit": 190.54,
+   "checkpoint_exit": 190.74,
    "price": 198.07,
    "to_stop": -30.0,
    "tolerance": false,
@@ -625,7 +625,7 @@
    "status": "EDGE_EXPIRED",
    "ret": 8.8,
    "peak_ret": 31.4,
-   "whatif_ret": 4.7,
+   "whatif_ret": 4.8,
    "held": 139,
    "weight_x": 0.74,
    "cap_trim": null

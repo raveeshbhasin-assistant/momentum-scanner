@@ -1,7 +1,7 @@
 {
  "version": 2,
  "asof": "2026-12-18",
- "scanned_at": "2026-12-18 19:51 ET",
+ "scanned_at": "2026-12-21 11:34 ET",
  "universe": 903,
  "ledger_start": "2025-01-02",
  "rule": {
@@ -104,7 +104,7 @@
    "SITM",
    "VIAV"
   ],
-  "since": "2026-12-17",
+  "since": "2026-12-18",
   "new_events": [],
   "new_fires": [],
   "new_sells": [],
@@ -2796,7 +2796,7 @@
    "ticker": "MKSI",
    "fired": "2026-02-11",
    "fire_close": 258.03,
-   "fire_r5": 17.8,
+   "fire_r5": 17.7,
    "fire_volr": 1.6,
    "gap": false,
    "gap_day": "2026-02-06",
@@ -3090,7 +3090,7 @@
    "sell_signal": null,
    "checkpoint": "2026-12-17",
    "checkpoint_ret": 4.8,
-   "checkpoint_exit": 190.54,
+   "checkpoint_exit": 190.74,
    "price": 198.07,
    "to_stop": -30.0,
    "tolerance": false,
@@ -3099,7 +3099,7 @@
    "status": "EDGE_EXPIRED",
    "ret": 8.8,
    "peak_ret": 31.4,
-   "whatif_ret": 4.7,
+   "whatif_ret": 4.8,
    "held": 139,
    "weight_x": 0.74,
    "cap_trim": null
@@ -5376,7 +5376,7 @@
    "date": "2026-02-11",
    "ticker": "MKSI",
    "type": "FIRE",
-   "detail": "+17.8% week on 1.6x volume"
+   "detail": "+17.7% week on 1.6x volume"
   },
   {
    "date": "2026-02-12",
@@ -6364,7 +6364,7 @@
    "ticker": "FCN",
    "price": 206.57,
    "r63": 46.8,
-   "rs63": 46.9,
+   "rs63": 46.8,
    "volr": 0.85,
    "pct_from_hi": -3.6
   },
@@ -6484,7 +6484,7 @@
   {
    "ticker": "CSCO",
    "r5": 11.4,
-   "volr": 1.37,
+   "volr": 1.38,
    "price": 130.97,
    "short": "both"
   },
