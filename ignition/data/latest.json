@@ -1,7 +1,7 @@
 {
  "version": 2,
  "asof": "2026-12-21",
- "scanned_at": "2026-12-21 21:50 ET",
+ "scanned_at": "2026-12-22 09:46 ET",
  "universe": 903,
  "ledger_start": "2025-01-02",
  "rule": {
@@ -103,7 +103,7 @@
    "JAZZ",
    "VIAV"
   ],
-  "since": "2026-12-18",
+  "since": "2026-12-21",
   "new_events": [],
   "new_fires": [],
   "new_sells": [],
