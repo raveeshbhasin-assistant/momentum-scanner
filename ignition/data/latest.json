@@ -1,7 +1,7 @@
 {
  "version": 2,
  "asof": "2026-12-23",
- "scanned_at": "2026-12-24 09:37 ET",
+ "scanned_at": "2026-12-24 12:30 ET",
  "universe": 903,
  "ledger_start": "2025-01-02",
  "rule": {
@@ -102,20 +102,11 @@
    "CYTK",
    "VIAV"
   ],
-  "since": "2026-12-21",
-  "new_events": [
-   {
-    "date": "2026-12-22",
-    "ticker": "MRNA",
-    "type": "EDGE_EXPIRED",
-    "detail": "63 sessions since last fire"
-   }
-  ],
+  "since": "2026-12-23",
+  "new_events": [],
   "new_fires": [],
   "new_sells": [],
-  "new_expired": [
-   "MRNA"
-  ],
+  "new_expired": [],
   "new_checkpoints": [],
   "checkpoint_open": [
    "DAL",
@@ -2803,7 +2794,7 @@
    "ticker": "MKSI",
    "fired": "2026-02-11",
    "fire_close": 258.03,
-   "fire_r5": 17.8,
+   "fire_r5": 17.7,
    "fire_volr": 1.6,
    "gap": false,
    "gap_day": "2026-02-06",
@@ -5383,7 +5374,7 @@
    "date": "2026-02-11",
    "ticker": "MKSI",
    "type": "FIRE",
-   "detail": "+17.8% week on 1.6x volume"
+   "detail": "+17.7% week on 1.6x volume"
   },
   {
    "date": "2026-02-12",
