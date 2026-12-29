@@ -1,7 +1,7 @@
 {
  "version": 2,
  "asof": "2026-12-28",
- "scanned_at": "2026-12-28 16:16 ET",
+ "scanned_at": "2026-12-28 22:56 ET",
  "universe": 903,
  "ledger_start": "2025-01-02",
  "rule": {
@@ -102,7 +102,7 @@
    "CYTK",
    "VIAV"
   ],
-  "since": "2026-12-24",
+  "since": "2026-12-28",
   "new_events": [],
   "new_fires": [],
   "new_sells": [],
@@ -3027,7 +3027,7 @@
   {
    "ticker": "MU",
    "fired": "2026-04-07",
-   "fire_close": 377.46,
+   "fire_close": 377.39,
    "fire_r5": 17.3,
    "fire_volr": 1.51,
    "gap": false,
@@ -3037,9 +3037,9 @@
    "pinned": false,
    "pin_sessions": null,
    "pin_dev": null,
-   "base": 321.7,
+   "base": 321.64,
    "entry_date": "2026-04-08",
-   "entry": 415.0,
+   "entry": 414.92,
    "refires": 0,
    "last_fire": "2026-04-15",
    "last_refire": null,
@@ -3053,12 +3053,12 @@
    "price": 746.26,
    "to_stop": -56.9,
    "tolerance": false,
-   "peak": 1213.18,
+   "peak": 1212.94,
    "sessions_since_fire": 177,
    "status": "EDGE_EXPIRED",
-   "ret": 79.8,
+   "ret": 79.9,
    "peak_ret": 192.3,
-   "whatif_ret": 79.8,
+   "whatif_ret": 79.9,
    "held": 182,
    "weight_x": 1.28,
    "cap_trim": null
@@ -6369,7 +6369,7 @@
    "price": 32.56,
    "r63": 56.8,
    "rs63": 53.7,
-   "volr": 1.21,
+   "volr": 1.22,
    "pct_from_hi": -0.8
   },
   {
@@ -6438,9 +6438,9 @@
   },
   {
    "ticker": "ANF",
-   "price": 193.22,
-   "r63": 44.0,
-   "rs63": 40.9,
+   "price": 193.04,
+   "r63": 43.9,
+   "rs63": 40.7,
    "volr": 0.91,
    "pct_from_hi": 0.0
   },
@@ -6464,7 +6464,7 @@
    "ticker": "CCI",
    "price": 91.83,
    "r63": 38.6,
-   "rs63": 35.5,
+   "rs63": 35.4,
    "volr": 0.76,
    "pct_from_hi": -0.1
   },
