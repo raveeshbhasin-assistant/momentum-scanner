@@ -1,7 +1,7 @@
 {
  "version": 2,
  "asof": "2026-12-30",
- "scanned_at": "2026-12-31 10:02 ET",
+ "scanned_at": "2026-12-31 13:20 ET",
  "universe": 903,
  "ledger_start": "2025-01-02",
  "rule": {
@@ -2793,7 +2793,7 @@
    "ticker": "MKSI",
    "fired": "2026-02-11",
    "fire_close": 258.03,
-   "fire_r5": 17.7,
+   "fire_r5": 17.8,
    "fire_volr": 1.6,
    "gap": false,
    "gap_day": "2026-02-06",
@@ -5373,7 +5373,7 @@
    "date": "2026-02-11",
    "ticker": "MKSI",
    "type": "FIRE",
-   "detail": "+17.7% week on 1.6x volume"
+   "detail": "+17.8% week on 1.6x volume"
   },
   {
    "date": "2026-02-12",
@@ -6407,7 +6407,7 @@
    "ticker": "EXPO",
    "price": 92.51,
    "r63": 41.9,
-   "rs63": 39.2,
+   "rs63": 39.1,
    "volr": 0.87,
    "pct_from_hi": -2.4
   },
@@ -6423,7 +6423,7 @@
    "ticker": "OPCH",
    "price": 31.51,
    "r63": 40.1,
-   "rs63": 37.4,
+   "rs63": 37.3,
    "volr": 0.74,
    "pct_from_hi": -13.9
   },
@@ -6439,7 +6439,7 @@
    "ticker": "VNT",
    "price": 43.78,
    "r63": 39.5,
-   "rs63": 36.8,
+   "rs63": 36.7,
    "volr": 1.11,
    "pct_from_hi": -5.4
   },
@@ -6455,7 +6455,7 @@
    "ticker": "IDXX",
    "price": 726.3,
    "r63": 39.1,
-   "rs63": 36.4,
+   "rs63": 36.3,
    "volr": 0.78,
    "pct_from_hi": -0.8
   },

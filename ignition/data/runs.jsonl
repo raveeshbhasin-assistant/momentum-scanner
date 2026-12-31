@@ -191,3 +191,4 @@
 {"run_at": "2026-12-30 13:12 ET", "asof": "2026-12-29", "since": "2026-12-29", "fires": [], "sells": [], "expired": [], "checkpoints": [], "carried": ["ROKU", "VAL"], "open": 25, "closed": 87}
 {"run_at": "2026-12-30 21:54 ET", "asof": "2026-12-30", "since": "2026-12-29", "fires": [], "sells": [], "expired": [], "checkpoints": [], "carried": ["ROKU", "VAL"], "open": 25, "closed": 87}
 {"run_at": "2026-12-31 10:02 ET", "asof": "2026-12-30", "since": "2026-12-30", "fires": [], "sells": [], "expired": [], "checkpoints": [], "carried": ["ROKU", "VAL"], "open": 25, "closed": 87}
+{"run_at": "2026-12-31 13:20 ET", "asof": "2026-12-30", "since": "2026-12-30", "fires": [], "sells": [], "expired": [], "checkpoints": [], "carried": ["ROKU", "VAL"], "open": 25, "closed": 87}
