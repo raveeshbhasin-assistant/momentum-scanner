@@ -1,7 +1,7 @@
 {
  "version": 2,
  "asof": "2026-12-30",
- "scanned_at": "2026-12-30 21:54 ET",
+ "scanned_at": "2026-12-31 10:02 ET",
  "universe": 903,
  "ledger_start": "2025-01-02",
  "rule": {
@@ -101,7 +101,7 @@
    "BURL",
    "CYTK"
   ],
-  "since": "2026-12-29",
+  "since": "2026-12-30",
   "new_events": [],
   "new_fires": [],
   "new_sells": [],
@@ -6407,7 +6407,7 @@
    "ticker": "EXPO",
    "price": 92.51,
    "r63": 41.9,
-   "rs63": 39.1,
+   "rs63": 39.2,
    "volr": 0.87,
    "pct_from_hi": -2.4
   },
@@ -6455,7 +6455,7 @@
    "ticker": "IDXX",
    "price": 726.3,
    "r63": 39.1,
-   "rs63": 36.3,
+   "rs63": 36.4,
    "volr": 0.78,
    "pct_from_hi": -0.8
   },
