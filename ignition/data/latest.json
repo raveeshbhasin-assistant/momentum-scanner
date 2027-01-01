@@ -1,7 +1,7 @@
 {
  "version": 2,
  "asof": "2026-12-31",
- "scanned_at": "2027-01-01 10:32 ET",
+ "scanned_at": "2027-01-01 13:40 ET",
  "universe": 903,
  "ledger_start": "2025-01-02",
  "rule": {
@@ -6407,7 +6407,7 @@
    "ticker": "IDXX",
    "price": 721.82,
    "r63": 39.4,
-   "rs63": 38.1,
+   "rs63": 38.2,
    "volr": 0.76,
    "pct_from_hi": -1.4
   },
@@ -6423,7 +6423,7 @@
    "ticker": "CDW",
    "price": 186.96,
    "r63": 38.2,
-   "rs63": 36.9,
+   "rs63": 37.0,
    "volr": 0.74,
    "pct_from_hi": -1.4
   },
