@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-31",
- "scanned_at": "2026-12-31 21:43 ET",
+ "scanned_at": "2027-01-01 10:32 ET",
  "summary": {
   "open": 25,
   "by_status": {
@@ -45,7 +45,7 @@
    "BURL",
    "CYTK"
   ],
-  "since": "2026-12-30",
+  "since": "2026-12-31",
   "new_events": [],
   "new_fires": [],
   "new_sells": [],
