@@ -1,7 +1,7 @@
 {
  "version": 1,
  "asof": "2026-12-31",
- "run_at": "2027-01-01T15:27Z",
+ "run_at": "2027-01-02T02:12Z",
  "rule": {
   "lookback": 5,
   "drop_pct": -3.0,
@@ -471,7 +471,7 @@
   }
  ],
  "summary": {
-  "since": "2026-12-30",
+  "since": "2026-12-31",
   "new_signals": [],
   "new_exits": [],
   "open": 0,
